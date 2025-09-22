@@ -1,0 +1,37 @@
+//rfce
+import React from "react";
+import Navbar from "./components/Navbar";
+import Home from "./components/Home";
+import About from "./components/About";
+import PortFolio from "./components/PortFolio";
+import Experiance from "./components/Experiance";
+import Footer from "./components/Footer";
+import Contact from "./components/Contact";
+import { Toaster } from "react-hot-toast";
+
+function App() {
+  return (
+    <>
+      <div>
+        <Navbar />
+        <Home />
+        <About />
+        <PortFolio />
+        <Experiance />
+        <Contact />
+
+        {/* YouTube Link */}
+        <a
+          href="https://www.youtube.com/watch?list=LL&v=hcpJnRKgNlQ"
+          target="_blank"
+          rel="noopener noreferrer"
+        ></a>
+        
+        <Footer />
+      </div>
+      <Toaster />
+    </>
+  );
+}
+
+export default App;
